@@ -1,0 +1,29 @@
+can you read https://metanit.com/cpp/tutorial/ html file and think deeper about my roadmap into c++ lang (but at this moment think about main things not about secondary). i want to see the:
+
+1) basics (standard syntax, pointers, types of data etc)
+2) basic operations with data structures
+3) how data types created and works (for example in python why dict has ~O(1) getting value by key etc) -- maybe types of arrays (i think that it is like in Rust we have arrays and vectors etc) etc -- and how to create my own type of array (think about type 'Tenzor' for operations with ML tenzors that has it specific methods)
+4) OOP
+5) basic std lib and its main methods only for first look at language
+
+---
+
+Second chapter is about hard-level of C++ lang (but described by maybe easy words for me):
+
+1) basics of Computer Science for programming and C++ role in apps optimizations (why we choose C++ instead of maybe the Rust -- because we can do ops with memory -- L1 / L2 CPU cache for example) -- i want an understanding of how can we use C++ to interact with computer (not apps but its CPU cores / memory / GPU etc)
+2) how to interact with GPU (OpenCL intro + CUDA intro + Apple Silicon intro with code examples) -- what is a OpenCL and why it is a slowest way to interact with GPU (i really like OpenCL but it failed because of proprietary drivers)
+3) main used compiler flags (clang + gcc)
+4) threads -- pthreads vs other implementation of threads -- Fibers for example --  and i want to see example of it use and how to create my own implementation of thread -- i really want to know threading part of C++ lang because i want in the future do optimizations (REST API / apps that hosts LLMs)
+5) maybe i forgot something
+
+---
+
+Third -- the hardest part: writing the lang like OpenCL but newer and more optimized (if it is possible to write this because of proprietary - closed - GPU drivers)
+
+---
+
+i wrote https://github.com/PHILIPP111007/ocean repo (the last and more complex) -- but all code (written in C lang) is written by LLM. i was only as an architect in this situation.
+But i known by myself at start how will my code work -- the architecture of this repo i known at the first moment without any computer science degree.
+
+and the first my step in the low-level languages is a https://github.com/PHILIPP111007/ML/tree/main/phils_model codebase (very maybe easy to you to understand) -- and my boss says that i have an intern
+level if we talk about working at Yandex company
