@@ -37,6 +37,14 @@
 
 Для каждого: создание, `push_back` / `emplace_back`, итерация (`for (auto& x : v)`), `size()`, `operator[]` vs `.at()`, и iterators (гл. 9.3). Затем глава 13 (Algorithms): `std::sort`, `std::find`, `std::copy`, `std::count_if` с lambdas — это C++-эквивалент Python-овских comprehensions + `sorted` + `filter`.
 
+> **📌 ЗАКРЕПЛЁННАЯ ЗАДАЧА (первая серьёзная, после прохода контейнеров):**
+> написать собственный контейнер — аналог Python `list`/`collections.deque` с методами
+> `push_left()` и `push_right()`, работающими за O(1) (amortized). Продумать memory layout
+> самостоятельно (варианты: circular buffer, chunked/deque-подобная структура, вектор с
+> «запасом» слева). Сравнить по производительности со `std::deque` и `std::vector`.
+> Референс — то, как устроен `std::deque` (см. `basics/containers/containers.cpp`, функция
+> `deque_syntax`), и CPython `collections/dequeobject.c`.
+
 ### 3. Как устроены типы данных и как они работают
 
 Это твой самый сильный вопрос и настоящая причина учить C++. Ответы на твои примеры:
