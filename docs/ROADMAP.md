@@ -12,6 +12,8 @@
 
 ### 1. Основы: синтаксис, типы, указатели
 
+`basics/syntax/all_syntax_for_beginners.cpp`
+
 Главы 2–4 metanit полностью покрывают это:
 
 - **Структура программы, переменные, I/O** (гл. 2): `main()`, `#include`, `std::cout` / `std::cin`, `using namespace std` (изучи это, а потом перестань использовать в global scope).
@@ -24,6 +26,8 @@
 Практика: перепиши свои упражнения из `basic_syntax/`, используя pointers и references; напиши функцию, которая меняет местами два int через pointers, затем через references, и напечатай адреса, чтобы *увидеть* это.
 
 ### 2. Базовые операции со структурами данных
+
+`basics/containers/containers.cpp`
 
 Глава 9 metanit (Containers). Для первого прохода выучи только эти, в таком порядке:
 
