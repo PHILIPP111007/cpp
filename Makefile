@@ -6,10 +6,10 @@ build:
 
 run:
 	clang++ -std=c++20 -g -O0 $(FILE) -o $(OUTPUT) && \
-	./$(OUTPUT) && \
+	$(OUTPUT) && \
 	rm $(OUTPUT)
 
 fast_run:
 	clang++ -std=c++20 -g -O3 -march=native $(FILE) -o $(OUTPUT) && \
-	./$(OUTPUT) && \
+	$(OUTPUT) && \
 	rm $(OUTPUT)
